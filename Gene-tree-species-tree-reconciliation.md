@@ -3,6 +3,7 @@
 Align, trim lots of files at once:
 
 `ls *fa | parallel muscle -in {} -out {.}.aln`
+
 `ls *aln | parallel trimAl -in {} -automated1 -phylip -out {.}.phy`
 
 Build ML trees for all gene family alignments. Use the *ufboot files for reconciliation.
