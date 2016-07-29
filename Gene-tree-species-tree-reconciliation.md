@@ -1,8 +1,17 @@
 ### Gene tree/species tree reconciliation with ALE
 
+Align, trim lots of files at once:
+
+`ls *fa | parallel muscle -in {} -out {.}.aln`
+`ls *aln | parallel trimAl -in {} -automated1 -phylip -out {.}.phy`
+
 Build ML trees for all gene family alignments. Use the *ufboot files for reconciliation.
 
 `iqtree -s alignmentFile -m TEST -bb 1000 -wbtl`
+
+or do many at once:
+
+`ls *phy | parallel iqtree -s {} -m TEST -bb 1000 -wbtl`
 
 Check gene trees contain only species tree names:
 
