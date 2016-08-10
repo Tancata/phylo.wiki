@@ -32,7 +32,7 @@ The output can be used as a .mt file for CONSEL.
 Pull out relevant data from the reconciliation files for branch-wise analysis:
 
 ```
-python build_DTL_table.py geneTreeDir/ > table.txt
+build_DTL_table.py geneTreeDir/ > table.txt
 ```
 
 Do some analysis :-)
