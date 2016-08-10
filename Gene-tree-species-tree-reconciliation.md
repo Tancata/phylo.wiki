@@ -29,6 +29,14 @@ ls *ufboot | parallel ALEobserve {}
 ls *ale | parallel ALEml_undated speciesTree {}
 ```
 
+To compare gene family likelihoods under a set of rooted species trees, you can have the reconciliation files in a number of different directories --- each named according to a rooting hypothesis. Then:
+
+```
+write_consel_file.py dir1 dir2 dir3 (etc)
+```
+
+The output can be used as a .mt file for CONSEL.
+
 Pull out relevant data from the reconciliation files for branch-wise analysis:
 
 ```
@@ -36,3 +44,6 @@ python build_DTL_table.py geneTreeDir/ > table.txt
 ```
 
 Do some analysis :-)
+
+#### Useful things
+
