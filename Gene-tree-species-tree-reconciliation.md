@@ -14,14 +14,6 @@ or do many at once:
 
 `ls *phy | parallel iqtree -s {} -m TEST -bb 1000 -wbtl`
 
-Check gene trees contain only species tree names:
-
-`python check_valid_species_names.py speciesTreeNewick geneTreeDir`
-
-Edit names if necessary (e.g. with edit_tree_names.py):
-
-`python edit_tree_names.py`
-
 Convert Newick bootstrapped files to ALE files, run undated reconciliation:
 
 ```
@@ -47,3 +39,10 @@ Do some analysis :-)
 
 #### Useful things
 
+Check gene trees contain only species tree names:
+
+`python check_valid_species_names.py speciesTreeNewick geneTreeDir`
+
+Edit names if necessary (e.g. with edit_tree_names.py):
+
+`python edit_tree_names.py`
