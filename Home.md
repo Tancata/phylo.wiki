@@ -1,2 +1,2 @@
-Documenting some phylogenetic workflows
+Documenting some phylogenetic workflows.
 
