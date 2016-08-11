@@ -24,10 +24,16 @@ ls *ale | parallel ALEml_undated speciesTree {}
 To compare gene family likelihoods under a set of rooted species trees, you can have the reconciliation files in a number of different directories --- each named according to a rooting hypothesis. Then:
 
 ```
-write_consel_file.py dir1 dir2 dir3 (etc)
+write_consel_file.py dir1 dir2 dir3 (etc) > myfile.mt
 ```
 
-The output can be used as a .mt file for CONSEL.
+The output can be used as a .mt file for CONSEL. For example:
+
+```
+makermt myfile
+
+consel myfile
+```
 
 Pull out relevant data from the reconciliation files for branch-wise analysis:
 
