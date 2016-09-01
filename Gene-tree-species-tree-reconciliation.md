@@ -33,6 +33,8 @@ The output can be used as a .mt file for CONSEL. For example:
 makermt myfile
 
 consel myfile
+
+catpv myfile
 ```
 
 Pull out relevant data from the reconciliation files for branch-wise analysis:
