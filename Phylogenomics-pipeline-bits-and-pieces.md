@@ -1,0 +1,1 @@
+cluster_to_seqfiles.py: Can be used to make a directory of FASTA sequence files based on the output of an MCL run and a FASTA file containing all the proteins referred to in that MCL file.
