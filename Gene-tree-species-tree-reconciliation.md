@@ -27,7 +27,7 @@ To compare gene family likelihoods under a set of rooted species trees, you can 
 write_consel_file.py dir1 dir2 dir3 (etc) > myfile.mt
 ```
 
-The output can be used as a .mt file for CONSEL. For example:
+The output can be used as a .mt file for CONSEL (NOTE: The order of the rooting hypotheses in myfile.mt is arbitrary, and may not be the same as the order in which the arguments appear on the input line. So check the file, and reorder the lines if you wish). For example:
 
 ```
 makermt myfile
